@@ -1,0 +1,2 @@
+# Opcional: solo necesario si usas --subir-azure o --solo-subir-azure
+azure-storage-blob>=12.19.0
